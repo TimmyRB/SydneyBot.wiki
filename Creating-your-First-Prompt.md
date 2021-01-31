@@ -1,7 +1,8 @@
 Make sure to follow the instructions on [How to Create a Command](https://github.com/TimmyRB/SydneyBot/wiki/Creating-your-First-Command) before continuing.
 
-First, let's add the Prompt import to our existing Command import
+First, let's modify our imports
 ```ts
+import { Permissions, MessageEmbed } from "discord.js";
 import { Command, Prompt } from "../../lib/models/bot";
 ```
 
