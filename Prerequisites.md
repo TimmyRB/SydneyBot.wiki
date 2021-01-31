@@ -51,3 +51,12 @@ DB_PASSWORD=password
 ```
 
 Congrats! You're now ready to start developing! You can run the bot by running `npm run start` in your command line.
+
+## Additional Tools
+
+If you're looking for a way to manage your cluster and verify that everything is writing to the Database correctly, I recommend using [Beekeeper Studio](https://www.beekeeperstudio.io/).
+
+For Visual Studio Code users, I recommend using the following Extensions for ease of developing
+* [DotENV](https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv)
+* [JavaScript File Header](https://marketplace.visualstudio.com/items?itemName=arjunkomath.js-file-header)
+* [npm](https://marketplace.visualstudio.com/items?itemName=eg2.vscode-npm-script)
