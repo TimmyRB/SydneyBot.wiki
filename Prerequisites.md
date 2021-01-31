@@ -1,5 +1,9 @@
 Before you can start coding we need to get a few things out of the way
 
+### Notice
+
+It is recommended to not run commands you're not developing as they may be server specific and could crash your bot when testing outside of the Sheridan SDNE Discord.
+
 ## NodeJS & NPM
 
 I recommend NodeJS [v12.18.3](https://nodejs.org/dist/v12.18.3/) but any version after that from the [NodeJS Website](https://nodejs.org/) will work as well. Make sure to restart and command prompts you have open so that you can use node & npm from the command line.
